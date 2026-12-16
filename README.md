@@ -119,4 +119,4 @@ Need help with integration or testing?
 
 ## License
 
-See the `LICENSE` file in this repository for the terms applicable to the repository contents. Use of the barKoder SDK itself is subject to the applicable barKoder license agreement.
+This package, including the barKoder scanning engine, is proprietary software of barKoder OOD, licensed under the [barKoder End User License Agreement](https://barkoder.com/eula) (see `LICENSE.txt`). A valid licence key is required; get a free trial key at [barkoder.com/trial](https://barkoder.com/trial).

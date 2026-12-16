@@ -1,0 +1,19 @@
+barKoder Barcode Scanner SDK
+Copyright (c) barKoder OOD. All rights reserved.
+
+This package, including the barKoder scanning engine and native libraries it
+contains, is proprietary software of barKoder OOD. It is licensed, not sold,
+under the barKoder End User License Agreement:
+
+    https://barkoder.com/eula
+
+You may use it only under that agreement and with a valid barKoder licence
+key. A free trial key is available at https://barkoder.com/trial.
+
+Nothing in this package grants any right to copy, modify, redistribute or
+sublicense the barKoder engine except as the EULA allows.
+
+--------------------------------------------------------------------------------
+Third-party notices
+--------------------------------------------------------------------------------
+[No third-party components are listed for this package today. Add the notices for any open-source components it includes.]

@@ -16,4 +16,5 @@ sublicense the barKoder engine except as the EULA allows.
 --------------------------------------------------------------------------------
 Third-party notices
 --------------------------------------------------------------------------------
-[No third-party components are listed for this package today. Add the notices for any open-source components it includes.]
+This package contains no third-party open-source components. Its code and
+native libraries (libBarkoder.so, libbktrack.so) are all barKoder's own.
